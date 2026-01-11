@@ -1,0 +1,56 @@
+# ===== Java =====
+*.class
+*.log
+*.ctxt
+
+# ===== Build Output =====
+*/target/
+/build/
+out/
+
+# *.jar
+# ===== Maven =====
+.mvn/wrapper/maven-wrapper.jar
+
+# ===== Gradle =====
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# ===== IDEs =====
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+.factorypath
+
+# VS Code
+.vscode/
+
+# NetBeans
+/nbproject/private/
+/build/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ===== OS Files =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+logs/
+*.log
+
+# ===== Spring Boot =====
+application-local.yml
+application-local.properties
+
+# ===== Test Reports =====
+/test-output/
+/surefire-reports/
